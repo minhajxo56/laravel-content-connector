@@ -25,7 +25,7 @@ class ContentConnectorServiceProvider extends ServiceProvider
                 $app->make(AssetProxyService::class)
             );
         });
-    }
+    } 
 
     public function boot(): void
     {

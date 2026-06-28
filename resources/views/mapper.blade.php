@@ -120,7 +120,7 @@
             });
 
             try {
-                const response = await fetch('/cf-connector/api/mappings', {
+                const response = await fetch('{{ route("cf-connector.mapper.store") }}', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
